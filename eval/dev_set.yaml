@@ -253,3 +253,11 @@ tasks:
   deliverables: [/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip, /filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip]
   final_message: false
   sha256: a0d86bb4f1d6b635bdbc93fdb0747289b473ea9795e59999303f844886aacc5e
+- id: roof-plant-coupling
+  title: Rooftop heat plant selection under coupled physical limits (practice)
+  domain: Mechanical engineering
+  grading: checks
+  time_limit_min: 60
+  deliverables: [/filesystem/roof_plant_coupling/output/submission.zip]
+  final_message: false
+  sha256: f2b76e8868537faf0df1a92a8cb5bab50b7d305a5038b57236e36403e1925041
