@@ -260,4 +260,4 @@ tasks:
   time_limit_min: 60
   deliverables: [/filesystem/roof_plant_coupling/output/submission.zip]
   final_message: false
-  sha256: bf76726abb83ab2cb8dc9e3bf7e318dbde34b40281df1a35cee5ef155d56ec74
+  sha256: f2b76e8868537faf0df1a92a8cb5bab50b7d305a5038b57236e36403e1925041
